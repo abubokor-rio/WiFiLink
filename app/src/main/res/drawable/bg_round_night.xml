@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Visible 36dp tile inside the 48dp touch target so the header button stays compact but tappable. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="6dp">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/night_hero_tint" />
+        <corners android:radius="10dp" />
+    </shape>
+</inset>

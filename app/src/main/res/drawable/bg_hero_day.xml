@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/day_hero_end"
+                android:startColor="@color/day_hero_start" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+
+    <!-- Soft glow tucked into the top-right corner -->
+    <item
+        android:width="150dp"
+        android:height="150dp"
+        android:gravity="top|end"
+        android:right="16dp"
+        android:top="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:endColor="#00FFFFFF"
+                android:gradientRadius="75dp"
+                android:startColor="@color/day_hero_glow"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Faint QR motif, kept in the upper area so the Scan button never hides it -->
+    <item
+        android:width="112dp"
+        android:height="112dp"
+        android:drawable="@drawable/hero_pattern_day"
+        android:gravity="top|end"
+        android:right="20dp"
+        android:top="6dp" />
+</layer-list>
