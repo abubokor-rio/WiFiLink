@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wi-Fi Link</string>
+    <string name="version_tag">v%1$s</string>
+    <string name="theme_toggle">Switch light / dark theme</string>
+
+    <string name="hero_note">Join a network by scanning its code, or type the details yourself.</string>
+    <string name="scan_button">Scan a Wi-Fi QR</string>
+    <string name="manual_button">Add network manually</string>
+
+    <string name="saved_title">Networks added by this app</string>
+    <plurals name="saved_count">
+        <item quantity="one">%1$d saved</item>
+        <item quantity="other">%1$d saved</item>
+    </plurals>
+    <string name="saved_meta">%1$s · %2$s</string>
+    <string name="empty_saved">Nothing here yet. Scan a code or enter the details to add your first network.</string>
+    <string name="clear_all">Clear all</string>
+
+    <string name="done_title">Network added</string>
+    <string name="bad_title">That didn\'t work</string>
+    <string name="forgot_title">Removed</string>
+    <string name="added_new">\"%1$s\" is saved. Android will connect to it when it is in range.</string>
+    <string name="added_updated">\"%1$s\" was updated with the new details.</string>
+    <string name="wifi_off_note">Wi-Fi is off right now. Turn it on to connect.</string>
+
+    <string name="ask_title">Add this network?</string>
+    <string name="ask_message">Name: %1$s\nSecurity: %2$s\nHidden: %3$s</string>
+    <string name="add_it">Add network</string>
+    <string name="skip">Not now</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="known_title">Already added</string>
+    <string name="known_message">\"%1$s\" is already saved by this app. Replace it only if the password changed.</string>
+    <string name="replace">Replace</string>
+    <string name="keep">Keep existing</string>
+
+    <string name="forget_title">Remove this network?</string>
+    <string name="forget_message">\"%1$s\" will be removed and the phone will stop connecting to it automatically.</string>
+    <string name="forget">Remove</string>
+    <string name="forgot_message">\"%1$s\" was removed.</string>
+    <string name="forget_failed">Android could not remove it. You may have already removed it in system settings.</string>
+
+    <string name="clear_title">Remove all saved networks?</string>
+    <plurals name="clear_message">
+        <item quantity="one">The %1$d network added by this app will be removed. Networks saved by you or other apps are not touched.</item>
+        <item quantity="other">All %1$d networks added by this app will be removed. Networks saved by you or other apps are not touched.</item>
+    </plurals>
+    <string name="clear">Remove all</string>
+    <string name="cleared_message">All networks added by this app were removed.</string>
+
+    <string name="open_settings">Open app settings</string>
+    <string name="fail_code">Android rejected the request (code %1$d).</string>
+
+    <string name="kind_open">Open</string>
+    <string name="kind_wpa2">WPA/WPA2</string>
+    <string name="kind_wpa3">WPA3</string>
+
+    <string name="bad_not_wifi">That QR code is not a Wi-Fi network code.</string>
+    <string name="bad_broken">The Wi-Fi QR code could not be read properly.</string>
+    <string name="bad_no_name">The code has no network name.</string>
+    <string name="bad_name_long">The network name is longer than the 32 bytes Wi-Fi allows.</string>
+    <string name="bad_no_secret">The network is secured but the code has no password.</string>
+    <string name="bad_secret_short">A WPA/WPA2 password must be 8 to 63 characters.</string>
+    <string name="bad_secret_long">The password is too long for this security type.</string>
+    <string name="bad_wep">WEP networks are not supported by Android suggestions.</string>
+    <string name="bad_enterprise">Enterprise (EAP) networks are not supported here.</string>
+    <string name="bad_unknown_type">This QR code uses an unknown security type.</string>
+
+    <string name="fail_no_wifi">This device does not provide Wi-Fi.</string>
+    <string name="fail_wpa3">This device does not support WPA3.</string>
+    <string name="fail_bad_details">Android rejected these network details.</string>
+    <string name="fail_permission">Allow this app to suggest Wi-Fi networks in Android settings, then try again.</string>
+    <string name="fail_too_many">Too many suggestions from this app. Remove a few and try again.</string>
+    <string name="fail_policy">A device policy is blocking Wi-Fi suggestions right now.</string>
+    <string name="fail_internal">Android had an internal error. Please try again.</string>
+    <string name="fail_replace">The existing network could not be replaced. Remove it first.</string>
+    <string name="fail_other">Android could not add this network.</string>
+
+    <!-- Scanner -->
+    <string name="scan_tip">Point the camera at a Wi-Fi QR code</string>
+    <string name="scan_other_code">That is not a Wi-Fi code. Keep looking.</string>
+    <string name="camera_needed">Camera access is needed to read QR codes.</string>
+    <string name="camera_denied">Camera access was denied. Allow it here or in app settings.</string>
+    <string name="no_camera">No usable camera was found on this device.</string>
+    <string name="camera_busy">The camera is unavailable right now. Try again.</string>
+    <string name="allow_camera">Allow camera</string>
+    <string name="try_again">Try again</string>
+    <string name="cancel">Cancel</string>
+    <string name="torch_label">Flashlight</string>
+
+    <!-- Manual entry -->
+    <string name="manual_title">Add network manually</string>
+    <string name="back_label">Back</string>
+    <string name="protection_label">Security</string>
+    <string name="name_label">Network name</string>
+    <string name="name_hint">e.g. Home WiFi</string>
+    <string name="secret_label">Password</string>
+    <string name="secret_hint">Network password</string>
+    <string name="hidden_label">This is a hidden network</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="join_button">Add to phone</string>
+    <string name="manual_note">The password is used once to add the network. It is never saved by this app.</string>
+    <string name="err_name_empty">Enter the network name.</string>
+    <string name="err_name_long">The name cannot be longer than 32 bytes.</string>
+    <string name="err_secret_wpa2">WPA/WPA2 passwords must be 8 to 63 characters.</string>
+    <string name="err_secret_wpa3">Enter a WPA3 password of at most 63 bytes.</string>
+</resources>
