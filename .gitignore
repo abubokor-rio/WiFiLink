@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.zip
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+*.swp
+*~
+
+# Signing material: NEVER commit
+keystore.properties
+*.jks
+*.keystore
+keystore_base64.txt
