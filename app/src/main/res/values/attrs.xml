@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colours resolved from the currently selected theme (no values-night needed). -->
+    <attr name="appBg" format="color" />
+    <attr name="appSurface" format="color" />
+    <attr name="appOutline" format="color" />
+    <attr name="appText" format="color" />
+    <attr name="appMuted" format="color" />
+    <attr name="appAccent" format="color" />
+    <attr name="appBad" format="color" />
+
+    <!-- Drawables resolved from the currently selected theme. -->
+    <attr name="appHeroBg" format="reference" />
+    <attr name="appFieldBg" format="reference" />
+    <attr name="appRoundBg" format="reference" />
+</resources>

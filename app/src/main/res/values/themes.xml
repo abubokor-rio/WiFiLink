@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WiFiLink" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/day_brand</item>
+        <item name="colorOnPrimary">@color/day_on_brand</item>
+        <item name="colorSurface">@color/day_surface</item>
+        <item name="colorOnSurface">@color/day_text</item>
+        <item name="android:colorBackground">@color/day_page</item>
+
+        <item name="appBg">@color/day_page</item>
+        <item name="appSurface">@color/day_surface</item>
+        <item name="appOutline">@color/day_outline</item>
+        <item name="appText">@color/day_text</item>
+        <item name="appMuted">@color/day_muted</item>
+        <item name="appAccent">@color/day_brand</item>
+        <item name="appBad">@color/day_bad</item>
+        <item name="appHeroBg">@drawable/bg_hero_day</item>
+        <item name="appFieldBg">@drawable/bg_field_day</item>
+        <item name="appRoundBg">@drawable/bg_round_day</item>
+
+        <!-- Pin widget text colours to our own palette. Material3's DayNight
+             parent otherwise picks up the *system* night colours, which makes
+             hints and field text light-on-white in light mode. -->
+        <item name="android:textColorPrimary">@color/day_text</item>
+        <item name="android:textColorSecondary">@color/day_muted</item>
+        <item name="android:editTextColor">@color/day_text</item>
+        <item name="editTextColor">@color/day_text</item>
+        <item name="colorOnSurfaceVariant">@color/day_muted</item>
+        <item name="colorControlNormal">@color/day_muted</item>
+
+        <item name="android:windowBackground">@color/day_page</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:statusBarColor">@color/day_page</item>
+        <item name="android:navigationBarColor">@color/day_page</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.WiFiLink.Dialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.WiFiLink.Dialog</item>
+    </style>
+
+    <style name="Theme.WiFiLink.Night" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/night_brand</item>
+        <item name="colorOnPrimary">@color/night_on_brand</item>
+        <item name="colorSurface">@color/night_surface</item>
+        <item name="colorOnSurface">@color/night_text</item>
+        <item name="android:colorBackground">@color/night_page</item>
+
+        <item name="appBg">@color/night_page</item>
+        <item name="appSurface">@color/night_surface</item>
+        <item name="appOutline">@color/night_outline</item>
+        <item name="appText">@color/night_text</item>
+        <item name="appMuted">@color/night_muted</item>
+        <item name="appAccent">@color/night_brand</item>
+        <item name="appBad">@color/night_bad</item>
+        <item name="appHeroBg">@drawable/bg_hero_night</item>
+        <item name="appFieldBg">@drawable/bg_field_night</item>
+        <item name="appRoundBg">@drawable/bg_round_night</item>
+
+        <item name="android:textColorPrimary">@color/night_text</item>
+        <item name="android:textColorSecondary">@color/night_muted</item>
+        <item name="android:editTextColor">@color/night_text</item>
+        <item name="editTextColor">@color/night_text</item>
+        <item name="colorOnSurfaceVariant">@color/night_muted</item>
+        <item name="colorControlNormal">@color/night_muted</item>
+
+        <item name="android:windowBackground">@color/night_page</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:statusBarColor">@color/night_page</item>
+        <item name="android:navigationBarColor">@color/night_page</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.WiFiLink.Dialog.Night</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.WiFiLink.Dialog.Night</item>
+    </style>
+
+    <style name="Theme.WiFiLink.Scan" parent="Theme.WiFiLink">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+
+    <!-- Day dialog: light surface so text is readable in light mode. -->
+    <style name="ThemeOverlay.WiFiLink.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/day_surface</item>
+        <item name="colorOnSurface">@color/day_text</item>
+        <item name="colorOnSurfaceVariant">@color/day_muted</item>
+        <item name="colorPrimary">@color/day_brand</item>
+        <item name="android:background">@color/day_surface</item>
+        <item name="android:textColorPrimary">@color/day_text</item>
+        <item name="android:textColorSecondary">@color/day_muted</item>
+    </style>
+
+    <!-- Night dialog: navy surface matching the dark palette. -->
+    <style name="ThemeOverlay.WiFiLink.Dialog.Night" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/night_surface</item>
+        <item name="colorOnSurface">@color/night_text</item>
+        <item name="colorOnSurfaceVariant">@color/night_muted</item>
+        <item name="colorPrimary">@color/night_brand</item>
+        <item name="android:background">@color/night_surface</item>
+        <item name="android:textColorPrimary">@color/night_text</item>
+        <item name="android:textColorSecondary">@color/night_muted</item>
+    </style>
+</resources>

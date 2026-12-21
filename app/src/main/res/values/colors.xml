@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Day palette -->
+    <color name="day_brand">#0F766E</color>
+    <color name="day_on_brand">#FFFFFF</color>
+    <color name="day_page">#EAF4F0</color>
+    <color name="day_surface">#F7FCFA</color>
+    <color name="day_outline">#CFE2DA</color>
+    <color name="day_text">#12312D</color>
+    <color name="day_muted">#56706C</color>
+    <color name="day_hero_start">#D6EEE7</color>
+    <color name="day_hero_end">#B7DDD2</color>
+    <color name="day_hero_tint">#1A0F766E</color>
+    <color name="day_hero_glow">#66FFFFFF</color>
+    <color name="day_field_stroke">#C2D8D1</color>
+    <color name="day_bad">#B3261E</color>
+
+    <!-- Night palette: navy blue throughout -->
+    <color name="night_brand">#7CC4FA</color>
+    <color name="night_on_brand">#0A1424</color>
+    <color name="night_page">#0A1424</color>
+    <color name="night_surface">#13213A</color>
+    <color name="night_outline">#27405F</color>
+    <color name="night_text">#EAF2FF</color>
+    <color name="night_muted">#A5B8D4</color>
+    <!-- Navy blue hero in dark mode -->
+    <color name="night_hero_start">#0E1C34</color>
+    <color name="night_hero_end">#1B3A66</color>
+    <color name="night_hero_tint">#3D6EA8</color>
+    <color name="night_hero_glow">#334A7FBF</color>
+    <color name="night_field_stroke">#2C4568</color>
+    <color name="night_bad">#FF8A80</color>
+
+    <!-- Theme-independent -->
+    <color name="scan_white">#FFFFFF</color>
+    <!-- Dark pill behind the scanner header text -->
+    <color name="scan_hint_bg">#B3000000</color>
+</resources>
